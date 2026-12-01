@@ -1,0 +1,153 @@
+@import url("./global.css");
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    background-color: transparent;
+    border-bottom: solid 1px var(--color-dourado-);
+}
+
+header img{
+    width: 92px;
+    height: 52px;
+    border-radius: 5px;
+}
+
+header a{
+    padding: 10px;
+    color: var(--color-dourado-);
+    background-color: var(--color-verdeProfundo-);
+    font-family: var(--font-family-secundary);
+    font-size: var(--font-size-button);
+    font-weight: var(--font-weight-button);
+    text-decoration: none;
+    border: solid 1px var(--color-dourado-);
+    border-radius: 5px;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 26px;
+}
+
+.menu a{
+    color: var(--color-marromEscuro-);
+    background-color: transparent;
+    font-family: var(--font-family-secundary);
+    font-size: var(--font-size-button);
+    font-weight: var(--font-weight-button);
+    text-decoration: none;
+    border: none;
+}
+
+body{
+    background-color: var(--color-creme-);
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 85px;
+    padding: 40px;
+}
+
+main img{
+    width: 206px;
+    height: 286px;
+    border-radius: 5px;
+}
+
+.inicio{
+    display: flex;
+    flex-direction: column;
+    justify-content: right;
+    align-items: start;
+    height: 155px;
+    width: 350px;
+}
+
+.inicio h1{
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-weight-h1);
+    color: var(--color-vinho-);
+}
+
+.inicio p{
+    font-family: var(--font-family-primary);
+    font-style: var(--font-style-decorativos);
+    font-size: var(--font-size-decorativos);
+    font-weight: var(--font-weight-decorativos);
+    color: var(--color-marromEscuro-);
+}
+
+.sobre{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    gap: 35px;
+    background-color: var(--color-verdeProfundo-);
+    margin: 20px;
+    border: solid 2px var(--color-dourado-);
+    border-radius: 12px;
+}
+
+.sobre img{
+    height: 420px;
+    width: 600px;
+    border: solid 1px var(--color-dourado-);
+    border-radius: 5px;
+}
+
+.historia{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.historia h2{
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-h2);
+    color: var(--color-dourado-);
+}
+
+.historia p{
+    font-family: var(--font-family-secundary);
+    font-size: var(--font-size-p);
+    font-weight: var(--font-weight-p);
+    color: var(--color-creme-);
+}
+
+.garantia{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.simbolo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.simbolo img{
+    height: 45px;
+    width: 45px;
+    border: none;
+}
