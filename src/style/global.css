@@ -21,13 +21,13 @@
     --font-family-secundary: "Montsetrat", sans-serif;
 
     /* Size */
-    --font-size-h1: 48px;
-    --font-size-h2: 36px;
-    --font-size-h3: 28px;
-    --font-size-destaques: 24px;
-    --font-size-decorativos: 20px;
+    --font-size-h1: 60px;
+    --font-size-h2: 48px;
+    --font-size-h3: 36px;
+    --font-size-destaques: 20px;
+    --font-size-decorativos: 28px;
     --font-size-p: 16px;
-    --font-size-button: 14px;
+    --font-size-button: 18px;
     --font-size-legendas: 12px;
 
     /* Weight */
