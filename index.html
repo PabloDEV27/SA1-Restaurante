@@ -1,137 +1,177 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bella Vita</title>
-    <link rel="stylesheet" href="./src/style/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
-        rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-</head>
-<header>
-
-    <img src="./src/assets/images/logo.svg" alt="Logo do Restaurante">
+    <link rel="stylesheet" href="./src/style/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <header>
+    <img src="./src/assets/images/logo.svg" alt="Logo do Restaurante" />
 
     <div class="menu">
-        <a href="">Início</a>
-        <a href="">Sobre nós</a>
-        <a href="">Pratos principais</a>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#pratosPrincipais">Pratos principais</a>
     </div>
 
-    <a href="">Fazer Reserva</a>
+    <a href="#reserva">Fazer Reserva</a>
+  </header>
 
-</header>
+  <body>
+    <main id="inicio">
+      <img src="./src/assets/images/localInterior.svg" alt="" />
 
-<body>
-
-    <main>
-
-        <img src="./src/assets/images/localInterior.svg" alt="">
-
-        <div class="inicio">
-            <h1>Bellavita</h1>
-            <p>Celebrar a beleza dos bons momentos por meio da gastronomia italiana, combinando tradição, qualidade e
-                sofisticação.</p>
-        </div>
-
+      <div class="inicio">
+        <h1>Bellavita</h1>
+        <p>
+          Celebrar a beleza dos bons momentos por meio da gastronomia italiana,
+          combinando tradição, qualidade e sofisticação.
+        </p>
+      </div>
     </main>
 
-    <div class="sobre">
+    <section class="sobre" id="sobre">
+      <img
+        src="./src/assets/images/localExterior.svg"
+        alt="Imagem Exterior do Restaurante"
+      />
 
-        <img src="./src/assets/images/localExterior.svg" alt="Imagem Exterior do Restaurante">
+      <div class="historia">
+        <h2>Sobre Nós</h2>
+        <p>
+          O Bellavita nasceu da inspiração de uma pequena cidade italiana, onde
+          a gastronomia sempre significou muito mais do que simplesmente comer:
+          significava carinho, tradição e reunir pessoas. 
+        </p>
+        <p>Tudo começou com
+          receitas de família, ingredientes frescos e o amor pela culinária
+          italiana. A mesa era o ponto de encontro, onde histórias eram
+          compartilhadas, momentos celebrados e tradições preservadas. Com o
+          passar dos anos, essa paixão ultrapassou fronteiras. A ideia era levar
+          um pouco dessa cultura para um novo endereço, mantendo a essência da
+          verdadeira gastronomia italiana. 
+        </p>
+        <p> 
+          Na BELLAVITA, acreditamos que a gastronomia vai muito além dos sabores.
+          Ela está presente nos encontros, nas conversas e nas lembranças que
+          tornam cada momento especial. Inspirados pela tradição italiana,
+          buscamos preservar a essência de uma culinária marcada pela qualidade
+          e pelo cuidado no preparo. 
+        </p>
+        <p>Mais do que servir pratos, queremos criar
+          momentos que mereçam ser lembrados. BELLAVITA. Onde a verdadeira vida
+          italiana acontece.
+        </p>
+        <span>Assim nasceu o BELLAVITA!</span>
 
-        <div class="historia">
-            <h2>Sobre Nós</h2>
-            <p>Na BELLAVITA, acreditamos que a gastronomia vai muito além dos sabores. Ela está presente nos encontros,
-                nas conversas e nas lembranças que tornam cada momento especial.
-                Inspirados pela tradição italiana, buscamos preservar a essência de uma culinária marcada pela qualidade
-                e pelo cuidado no preparo.
-                Mais do que servir pratos, queremos criar momentos que mereçam ser lembrados.
-                BELLAVITA. Onde a verdadeira vida italiana acontece.</p>
-
-            <div class="garantia">
-                <div class="simbolo">
-                    <img src="./src/assets/images/simboloGastronomia.svg" alt="Simbolo de Gastronomia">
-                    <p>Gastronomoa</p>
-                </div>
-                <div class="simbolo">
-                    <img src="./src/assets/images/simboloExperiencia.svg" alt="Simbolo de Experiência">
-                    <p>Experiência</p>
-                </div>
-                <div class="simbolo">
-                    <img src="./src/assets/images/simboloBemEstar.svg" alt="Simbolo de Bem-Estar">
-                    <p>Bem-Estar</p>
-                </div>
-            </div>
+        <div class="garantia">
+          <div class="simbolo">
+            <img
+              src="./src/assets/images/simboloGastronomia.svg"
+              alt="Simbolo de Gastronomia"
+            />
+            <p>Gastronomia</p>
+          </div>
+          <div class="simbolo">
+            <img
+              src="./src/assets/images/simboloExperiencia.svg"
+              alt="Simbolo de Experiência"
+            />
+            <p>Experiência</p>
+          </div>
+          <div class="simbolo">
+            <img
+              src="./src/assets/images/simboloBemEstar.svg"
+              alt="Simbolo de Bem-Estar"
+            />
+            <p>Bem-Estar</p>
+          </div>
         </div>
+      </div>
+    </section>
 
-    </div>
-
-    <h2>Pratos Principais</h2>
-
-    <div class="pratosPrincipais">
+    <section id="pratosPrincipais">
+      <h2>Pratos Principais</h2>
+      <div class="pratosPrincipais">
         <div class="cardPrato">
-            <h3>Pizza Napoletana</h3>
-            <div class="prato">
-                <img src="./src/assets/images/pizzaNapoletana.svg" alt="">
-                <p>Pizza com massa de fermentação longa, borda alta e fofa, coberta com molho de tomate San...</p>
-            </div>
+          <h3>Pizza Napoletana</h3>
+          <div class="prato">
+            <img src="./src/assets/images/pizzaNapoletana.svg" alt="" />
+            <p>
+              Pizza com massa de fermentação longa, borda alta e fofa, coberta
+              com molho de tomate San Marzano, mozzarella de búfala fresca,
+              folhas de manjericão e um fio de azeite extravirgem.
+            </p>
+          </div>
         </div>
         <div class="cardPrato">
-            <h3>Spaghetti alla Carbonara</h3>
-            <div class="prato">
-                <img src="./src/assets/images/spaghetti.svg" alt="">
-                <p>Massa clássica romana preparada com ovos, queijo Pecorino Romano ou Parmesão, pimenta-do-reino...</p>
-            </div>
+          <h3>Spaghetti alla Carbonara</h3>
+          <div class="prato">
+            <img src="./src/assets/images/spaghetti.svg" alt="" />
+            <p>
+              Massa clássica romana preparada com ovos, queijo Pecorino Romano
+              ou Parmesão, pimenta-do-reino moída na hora e guanciale crocante,
+              resultando em um molho cremoso e aveludado.
+            </p>
+          </div>
         </div>
         <div class="cardPrato">
-            <h3>Lagna alla Bolognese</h3>
-            <div class="prato">
-                <img src="./src/assets/images/lagna.svg" alt="">
-                <p>Camadas de massa intercaladas com ragù (molho de carne moída com tomate), molho bechamel e queijo...
-                </p>
-            </div>
+          <h3>Lagna alla Bolognese</h3>
+          <div class="prato">
+            <img src="./src/assets/images/lagna.svg" alt="" />
+            <p>
+              Camadas de massa intercaladas com ragù (molho de carne moída com
+              tomate), molho bechamel e queijo Parmigiano-Reggiano gratinado ao
+              forno até dourar.
+            </p>
+          </div>
         </div>
         <div class="cardPrato">
-            <h3>Bistecca alla Fiorentina</h3>
-            <div class="prato">
-                <img src="./src/assets/images/bistecca.svg" alt="">
-                <p>Um corte espesso e nobre de carne de boi (como o T-bone), grelhado na brasa ao ponto para...</p>
-            </div>
+          <h3>Bistecca alla Fiorentina</h3>
+          <div class="prato">
+            <img src="./src/assets/images/bistecca.svg" alt="" />
+            <p>
+              Um corte espesso e nobre de carne de boi (como o T-bone), grelhado
+              na brasa ao ponto para manter toda a sua suculência, finalizado
+              com flor de sal, alecrim e azeite.
+            </p>
+          </div>
         </div>
-    </div>
+      </div>
+    </section>
 
-    <div class="reserva">
+    <section class="reserva" id="reserva">
+      <h2></h2>
 
-        <h2></h2>
+      <form action=""></form>
 
-        <form action=""></form>
-
-        <div class="contato">
-            <div class="instagram">
-
-            </div>
-            <div class="whatsaap">
-
-            </div>
-            <div class="horario">
-
-            </div>
-            <div class="endereco">
-
-            </div>
+      <div class="contato">
+        <div class="instagram">
+            <a href="https://www.instagram.com/pablo.03.05/">Visite nosso Instagram</a>
         </div>
-
-    </div>
-
-
-</body>
-
+        <div class="whatsaap">
+            <a href="https://wa.me/5511919539322?text=Olá!%20Gostaria%20de%fazer%uma%reserva.">Faça seu pedido</a>
+        </div>
+        <div class="horario">
+            <p></p>
+        </div>
+        <div class="endereco">
+            <a href="https://share.google/8orVTSereaq8N15gZ" target="_blank" rel="noopener noreferrer">Acessar no Google</a>
+        </div>
+      </div>
+    </section>
+  </body>
 </html>

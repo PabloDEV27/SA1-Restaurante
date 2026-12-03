@@ -1,5 +1,9 @@
 @import url("./global.css");
 
+html{
+    scroll-behavior: smooth;
+}
+
 header{
     display: flex;
     flex-direction: row;
@@ -7,8 +11,10 @@ header{
     align-items: center;
     gap: 60px;
     padding: 20px;
+    margin: 20px;
     background-color: transparent;
-    border-bottom: solid 1px var(--color-dourado-);
+    border: solid 1px var(--color-vinho-);
+    border-radius: 12px;
 }
 
 header img{
@@ -54,9 +60,9 @@ body{
 main{
     display: flex;
     flex-direction: row;
-    justify-content: left;
+    justify-content: center;
     align-items: center;
-    gap: 400px;
+    gap: 200px;
     padding: 120px;
     padding-left: 180px;
 }
@@ -70,10 +76,10 @@ main img{
 .inicio{
     display: flex;
     flex-direction: column;
-    justify-content: right;
+    justify-content: left;
     align-items: start;
-    height: 280px;
-    width: 500px;
+    height: 300px;
+    width: 600px;
 }
 
 .inicio h1{
@@ -96,7 +102,7 @@ main img{
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    padding: 100px;
+    padding: 80px;
     padding-left: 120px;
     gap: 60px;
     background-color: var(--color-verdeProfundo-);
@@ -132,6 +138,13 @@ main img{
     font-size: var(--font-size-p);
     font-weight: var(--font-weight-p);
     color: var(--color-creme-);
+}
+
+.historia span{
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-destaques);
+    font-weight: var(--font-weight-destaques);
+    color: var(--color-dourado-);
 }
 
 .garantia{
