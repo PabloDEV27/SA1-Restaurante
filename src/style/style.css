@@ -224,3 +224,40 @@ h2{
     font-weight: var(--font-weight-destaques);
     color: var(--color-creme-);
 }
+
+.reserva{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+    padding-left: 120px;
+    gap: 60px;
+    background-color: var(--color-verdeProfundo-);
+    margin: 20px;
+    border: solid 2px var(--color-dourado-);
+    border-radius: 12px;
+}
+
+.reserva h2{
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-h2);
+    color: var(--color-dourado-);
+}
+
+.informacoesContato{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border-radius: 5px;
+    color: var(--color-creme-);
+}
