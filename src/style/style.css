@@ -11,6 +11,7 @@ header{
     align-items: center;
     gap: 60px;
     padding: 20px;
+    padding-left: 0px;
     margin: 20px;
     background-color: transparent;
     border-bottom: solid 1px var(--color-vinho-);
@@ -54,6 +55,7 @@ header a{
 
 body{
     background-color: var(--color-creme-);
+    transition: 0.5ms; /*ARRUMAR*/
 }
 
 main{
@@ -63,20 +65,20 @@ main{
     align-items: center;
     gap: 200px;
     padding: 120px;
-    padding-left: 180px;
-}
-
-main img{
-    width: 400px;
-    height: 580px;
-    border-radius: 5px;
+    padding-left: 70px;
+    background-image: linear-gradient(
+      to right,
+      rgba(243, 235, 221, 0) 45%,   /* Totalmente transparente até 45% da tela */
+      rgba(243, 235, 221, 0.85) 68%, /* Começa a ficar bem suave */
+      var(--color-creme-) 82%         /* Fica 100% creme a partir de 82% */
+    ),
+    url('../assets/images/exteriorBellavita.svg');;
 }
 
 .inicio{
     display: flex;
     flex-direction: column;
-    justify-content: left;
-    align-items: start;
+    justify-content: right;
     height: 300px;
     width: 600px;
 }
@@ -102,10 +104,10 @@ main img{
     justify-content: center;
     align-items: center;
     padding: 80px;
-    padding-left: 120px;
+    padding-left: 100px;
     gap: 60px;
     background-color: var(--color-verdeProfundo-);
-    margin: 20px;
+    margin: 50px;
     border: solid 2px var(--color-dourado-);
     border-radius: 12px;
 }
@@ -269,20 +271,20 @@ h2{
 input[type=text], 
 input[type=tel], 
 input[type=email]{
-    width: 284px;
+    width: 300px;
     height: 42px;
     padding: 12px 228px 12px 14px;
 }
 
 input[type=number],
 input[type=date]{
-    width: 135px;
+    width: 140px;
     height: 42px;
     padding: 12px 24px 12px 14px;
 }
 
 input[name="mensagem"]{
-    width: 284px;
+    width: 300px;
     height: 100px;
 }
 
@@ -299,7 +301,7 @@ input[name="mensagem"]{
     align-items: center;
     gap: 10px;
     padding: 15px, 72.5px;
-    width: 284px;
+    width: 300px;
     height: 48px;
     border-radius: 5px;
     background-color: var(--color-vinho-);
@@ -309,4 +311,34 @@ input[name="mensagem"]{
 .informacoesContato form button img{
     width: 24px;
     height: 24px;
+}
+
+.redes{
+    display: flex;
+    flex-direction: column;
+    justify-content: right;
+    align-items: center;
+}
+
+.contato{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: start;
+    gap: 30px;
+    padding: 28px;
+    border-bottom: solid 1px var(--color-dourado-);
+}
+
+.contato a{
+    text-decoration: none;
+} /*ARRUMAR*/
+
+.funcionamento{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: start;
+    gap: 30px;
+    padding: 28px;
 }
