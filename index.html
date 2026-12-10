@@ -137,44 +137,25 @@
       <h2>Faça sua Reserva</h2>
 
       <div class="informacoesContato">
-        <form action="">
+        <form>
 
           <fieldset>
 
-            <legend>Contato</legend>
+            <input type="text" name="nome" id="nome" placeholder="Nome">
 
-            <label for="">Nome</label>
-            <input type="text" name="nome" id="nome">
+            <input type="tel" name="telefone" id="telefone" placeholder="Telefone">
 
-            <label for="">Telefone</label>
-            <input type="tel" name="telefone" id="telefone">
+            <input type="email" name="email" id="email" placeholder="Email">
 
-            <label for="">Email</label>
-            <input type="email" name="email" id="email">
+            <div class="inputMenor">
+              <input type="number" name="qtdePessoas" id="qtdePessoas" placeholder="Qtde de pessoas">
 
-          </fieldset>
+              <input type="date" name="data" id="data" placeholder="Data">
+            </div>
+            
+            <input type="text" name="mensagem" id="mensagem" placeholder="Mensagem">
 
-          <fieldset>
-
-            <legend>Quantidade de Pessoas</legend>
-
-            <label for="">Adultos</label>
-            <input type="number" name="qtdeAdulto" id="qtdeAdulto">
-
-            <label for="">Crianças</label>
-            <input type="number" name="qtdeCrianca" id="qtdeCrianca">
-
-          </fieldset>
-
-          <fieldset>
-
-            <legend>Data e Horário</legend>
-
-            <label for="">Data</label>
-            <input type="date" name="data" id="data">
-
-            <label for="">Horário</label>
-            <input type="time" name="horario" id="horario">
+            <button>Enviar Reserva<img src="./src/assets/images/iconReserva.svg" alt=""></button>
 
           </fieldset>
 
