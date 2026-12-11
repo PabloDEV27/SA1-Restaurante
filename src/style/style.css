@@ -1,10 +1,6 @@
 @import url("./global.css");
 
-html{
-    scroll-behavior: smooth;
-}
-
-header{
+/* header{
     display: flex;
     flex-direction: row;
     justify-content: space-around;
@@ -55,7 +51,7 @@ header a{
 
 body{
     background-color: var(--color-creme-);
-    transition-duration: 0.5ms; /*ARRUMAR*/
+    transition-duration: 0.5ms; 
 }
 
 main{
@@ -78,8 +74,8 @@ main{
     justify-content: right;
     align-items: center;
     gap: 28px;
-    height: 400px;
-    width: 500px;
+    height: 60vh;
+    width: 80vh;
 }
 
 .inicio h1{
@@ -331,7 +327,7 @@ input[name="mensagem"]{
 
 .contato a{
     text-decoration: none;
-} /*ARRUMAR*/
+}
 
 .funcionamento{
     display: flex;
@@ -340,4 +336,381 @@ input[name="mensagem"]{
     align-items: start;
     gap: 30px;
     padding: 28px;
+} */
+
+
+body{
+    background-color: var(--color-creme-);
+    transition-duration: 0.5ms; 
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    margin: 12px;
+    padding: 25px 8px;
+    gap: 152px;
+    background-color: transparent;
+    border-bottom: solid 1px var(--color-vinho-);
+}
+
+header img{
+    height: 52px;
+    width: 92px;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.menu a{
+    color: var(--color-marromEscuro-);
+    background-color: transparent;
+    font-family: var(--font-family-secundary);
+    font-size: var(--font-size-button);
+    font-weight: var(--font-weight-button);
+    text-decoration: none;
+    border: none;
+}
+
+header a{
+    padding: 10px;
+    color: var(--color-dourado-);
+    background-color: var(--color-verdeProfundo-);
+    font-family: var(--font-family-secundary);
+    font-size: var(--font-size-button);
+    font-weight: var(--font-weight-button);
+    text-decoration: none;
+    border: solid 1px var(--color-dourado-);
+    border-radius: 5px;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    align-items: center;
+    padding: 20px;
+    background-image: url('../assets/images/exteriorBellavita.svg');
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: var(--color-creme-);
+}
+
+.inicio{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:unset;
+    height: 298px;
+    width: 474px;
+}
+
+.inicio h1{
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-weight-h1);
+    color: var(--color-vinho-);
+}
+
+.inicio p{
+    font-family: var(--font-family-primary);
+    font-style: var(--font-style-decorativos);
+    font-size: var(--font-size-decorativos);
+    font-weight: var(--font-weight-decorativos);
+    color: var(--color-marromEscuro-);
+}
+
+.sobre{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    padding: 28px;
+    background-color: var(--color-verdeProfundo-);
+    border-radius: 12px;
+}
+
+.sobre img{
+    height: 600px;
+    width: 420px;
+}
+
+.historia{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 36px;
+    gap: 20px;
+}
+
+.historia h2{
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-h2);
+    color: var(--color-dourado-);
+}
+
+.historia p{
+    font-family: var(--font-family-secundary);
+    font-size: var(--font-size-p);
+    font-weight: var(--font-weight-p);
+    color: var(--color-creme-);
+}
+
+.historia span{
+    gap: 8px;
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-destaques);
+    font-weight: var(--font-weight-destaques);
+    color: var(--color-dourado-);
+}
+
+.garantias{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.simbolo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.simbolo img{
+    height: 68px;
+    width: 68px;
+}
+
+.simbolo p{
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-decorativos);
+    font-weight: var(--font-weight-decorativos);
+    color: var(--color-dourado-);
+}
+
+.pratosPrincipais{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+.pratosPrincipais  h2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 45px;
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-h2);
+    color: var(--color-vinho-);
+}
+
+.cardsPratos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 400px;
+    padding: 45px;
+    gap: 90px;
+}
+
+.cardPrato{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-vinho-);
+    border: solid 2px var(--color-dourado-);
+    border-radius: 12px;
+}
+
+.cardPrato h3{
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-h3);
+    color: var(--color-dourado-);
+}
+
+.prato{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    padding: 24px;
+}
+
+.prato img{
+    height: 200px;
+    width: 150px;
+}
+
+.prato p{
+    font-family: var(--font-family-secundary);
+    font-size: var(--font-size-destaques);
+    font-weight: var(--font-weight-destaques);
+    color: var(--color-creme-);
+}
+
+.reserva{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    gap: 30px;
+    padding: 42px;
+    background-color: var(--color-verdeProfundo-);
+    border: solid 1px var(--color-dourado-);
+    border-radius: 12px;
+}
+
+.reserva h2{
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-h2);
+    color: var(--color-dourado-);
+}
+
+.informacoesContato{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.informacoesContato form fieldset{
+    display: grid;
+    grid-template-columns: 1fr, 1fr, 1fr, 0.5fr, 1fr;
+    gap: 12px;
+    padding: 28px;
+}
+
+.informacoesContato form fieldset input{
+    border: solid 1px var(--color-dourado-);
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: rgb(255, 255, 255, 0.6);
+}
+
+input[type=text], 
+input[type=tel], 
+input[type=email]{
+    width: 450px;
+    height: 64px;
+    padding: 12px 228px 12px 14px;
+}
+
+input[type=number],
+input[type=date]{
+    width: 210px;
+    height: 64px;
+    padding: 12px 24px 12px 14px;
+}
+
+input[name="mensagem"]{
+    width: 450px;
+    height: 100px;
+}
+
+.inputMenor{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.informacoesContato form button{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 15px, 72.5px;
+    width: 450px;
+    height: 72px;
+    border-radius: 5px;
+    background-color: var(--color-vinho-);
+    color: var(--color-creme-);
+}
+
+.informacoesContato form button img{
+    width: 24px;
+    height: 24px;
+}
+
+
+/*ARRUMAR A ORGANIZAÇÃO DESSAS DIV*/
+.redes{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contato{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: start;
+    gap: 30px;
+    padding: 28px;
+    border-bottom: solid 1px var(--color-dourado-);
+}
+
+.contato a{
+    font-family: var(--font-family-secundary);
+    font-size: var(--font-size-p);
+    font-weight: var(--font-weight-p);
+    color: white;
+    text-decoration: none;
+}
+
+.funcionamento{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: start;
+    gap: 30px;
+    padding: 28px;
+}
+
+.localizacao a{
+    font-family: var(--font-family-secundary);
+    font-size: var(--font-size-p);
+    font-weight: var(--font-weight-p);
+    color: white;
+    text-decoration: none;
+}
+
+.horario{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: start;
+    gap: 30px;
+    padding: 28px;
+}
+
+.horario p{
+    font-family: var(--font-family-secundary);
+    font-size: var(--font-size-p);
+    font-weight: var(--font-weight-p);
+    color: white;
+    text-decoration: none;
 }
