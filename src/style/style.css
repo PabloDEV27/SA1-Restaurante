@@ -591,7 +591,7 @@ main{
     display: flex;
     flex-direction: row;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     gap: 16px;
 }
 
@@ -627,6 +627,7 @@ input[type=date]{
 input[name="mensagem"]{
     width: 450px;
     height: 100px;
+    padding: 12px 228px 60px 14px;
 }
 
 .inputMenor{
@@ -654,23 +655,32 @@ input[name="mensagem"]{
     height: 24px;
 }
 
-
-/*ARRUMAR A ORGANIZAÇÃO DESSAS DIV*/
 .redes{
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    justify-content: flex-start;
+    padding: 30px;
+}
+
+hr{
+    border: solid 0.5px var(--color-dourado-);
+    /* height: 0.5px; */
+    width: 416px;
+    margin: 28px;
 }
 
 .contato{
     display: flex;
     flex-direction: column;
-    justify-content: left;
-    align-items: start;
-    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 45px;
     padding: 28px;
-    border-bottom: solid 1px var(--color-dourado-);
+}
+
+.contato img{
+    height: 24px;
+    width: 24px;
 }
 
 .contato a{
@@ -681,13 +691,45 @@ input[name="mensagem"]{
     text-decoration: none;
 }
 
+.instagram{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.whatsapp{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.avaliacao{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
 .funcionamento{
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 45px;
+    padding: 28px;   
+}
+
+.localizacao{
+    display: flex;
+    flex-direction: row;
     justify-content: left;
-    align-items: start;
-    gap: 30px;
+    align-items: center;
+    gap: 12px;
     padding: 28px;
+    height: 56px;
+    width: 420px;
 }
 
 .localizacao a{
@@ -698,13 +740,25 @@ input[name="mensagem"]{
     text-decoration: none;
 }
 
+.localizacao img{
+    height: 36px;
+    width: 36px;
+}
+
 .horario{
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     justify-content: left;
-    align-items: start;
-    gap: 30px;
+    align-items: center;
+    gap: 12px;
     padding: 28px;
+}
+
+.textoHorario{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
 }
 
 .horario p{
@@ -713,4 +767,9 @@ input[name="mensagem"]{
     font-weight: var(--font-weight-p);
     color: white;
     text-decoration: none;
+}
+
+.horario img{
+    height: 36px;
+    width: 36px;
 }
